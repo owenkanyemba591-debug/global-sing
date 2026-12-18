@@ -1,0 +1,16 @@
+{
+  "name": "global-sing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small-group live singing rooms with consent-based recording",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Sing live with people around the world. Create a room for up to eight singers and record together with everyone's consent.">
+  <title>Global Sing — Your voice, their voice, one world of music</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Global Sing home"><span class="brand-mark">G</span>global<span>sing</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#discover">Discover</a>
+      <a href="#live-rooms">Live rooms</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+    <div id="auth-actions" class="auth-actions">
+      <button class="button button-small button-outline" data-action="open-login">Log in</button>
+      <button class="button button-small button-primary" data-action="open-register">Sign up</button>
+    </div>
+  </header>
+  <main id="app">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> A world of voices, in harmony</div>
+        <h1>Your voice.<br>Their voice.<br><span>One world of music.</span></h1>
+        <p>Find your people, sing together live, and make something that could only happen across borders.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" data-action="create-room">Start singing <span aria-hidden="true">↗</span></button>
+          <a class="button button-quiet" href="#live-rooms">Explore live rooms <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof"><span class="avatar-stack" aria-hidden="true"><i>O</i><i>T</i><i>P</i><i>V</i><i>M</i></span><span>Malawian voices. One shared moment.</span></div>
+      </div>
+      <div class="hero-art">
+        <img class="hero-photo" src="/images/global-sing-friends.jpeg" alt="Friends together outdoors">
+        <div class="photo-top-label"><span class="pulse-dot"></span> GLOBAL SING · MALAWI</div>
+        <div class="photo-nameplate">
+          <span class="photo-kicker">FEATURED VOICES</span>
+          <div class="photo-names"><span>Owen</span><span>Tamala</span><span>Philip</span><span>Vitumbiko</span><span>Mphatso</span></div>
+          <span class="photo-caption">Five voices, one shared song.</span>
+        </div>
+      </div>
+    </section>
+    <section class="feature-strip" id="how-it-works">
+      <div><span class="feature-icon">◉</span><span><strong>Real live audio</strong><small>Sing and hear each other in the room</small></span></div>
+      <div><span class="feature-icon">◎</span><span><strong>Up to eight people</strong><small>More than a duet. Make room for a choir.</small></span></div>
+      <div><span class="feature-icon">◌</span><span><strong>Consent comes first</strong><small>Recording starts only when everyone agrees</small></span></div>
+    </section>
+    <section class="rooms-section" id="live-rooms">
+      <div class="section-heading">
+        <div><div class="eyebrow">Find your next harmony</div><h2>Live rooms</h2></div>
+        <button class="text-button" data-action="refresh-rooms">Refresh rooms <span aria-hidden="true">↻</span></button>
+      </div>
+      <div id="room-list" class="room-grid"><div class="empty-state">Finding rooms that are live now…</div></div>
+    </section>
+    <section class="bottom-cta" id="discover">
+      <div class="cta-orb"><span>♫</span></div>
+      <div><div class="eyebrow">The world is your choir</div><h2>Your next favourite voice<br>could be anywhere.</h2></div>
+      <button class="button button-primary" data-action="create-room">Create a live room <span aria-hidden="true">↗</span></button>
+    </section>
+    <footer><a class="brand footer-brand" href="/"><span class="brand-mark">G</span>global<span>sing</span></a><span>Built for voices that find each other.</span><span class="creator-credit">Made by <strong>Owen Kanyemba</strong> under <strong>Geofgilberts Innovations</strong></span><span class="footer-note">Use music you have permission to perform.</span></footer>
+  </main>
+  <dialog id="room-dialog" class="modal">
+    <button class="modal-close" type="button" aria-label="Close dialog" data-action="close-dialog">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
