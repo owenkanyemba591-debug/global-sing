@@ -41,6 +41,12 @@ Caddy provides automatic HTTPS and reverse-proxies HTTP and WebSocket traffic. T
 - Set `TURN_URLS`, `TURN_USERNAME`, and `TURN_CREDENTIAL` for a TURN relay.
 - Set `ICE_SERVERS` to a JSON array for complete custom ICE configuration.
 
+### Free public preview on Render
+
+The repository includes a Render Blueprint at `render.yaml`. In Render, create a new Blueprint from this GitHub repository to deploy the Node.js service and receive a public `onrender.com` URL.
+
+Render's free web services sleep after 15 minutes without traffic and can take about a minute to wake up. Their filesystem is temporary, so accounts, SQLite data, and uploads are lost when the service restarts, redeploys, or sleeps. Use this free setup for testing only, not for persistent user data.
+
 ## Recording and room limits
 
 The eight-person limit is enforced by the server, not just the interface. Audio uses a peer-to-peer mesh, which is suitable only for small rooms; larger rooms need an SFU media server.

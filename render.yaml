@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: global-sing
+    runtime: node
+    plan: free
+    rootDir: chichewa/globalsingingwebsite
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.21.0
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /tmp/globalsing-data
